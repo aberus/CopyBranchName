@@ -1,5 +1,5 @@
 [marketplace]: <https://marketplace.visualstudio.com/items?itemName=aberus.CopyBranchName>
-[vsixgallery]: <https://www.vsixgallery.com/extension/CopyBranchName.e3e0fab3-e833-45fe-9226-7cad2427e5a5>
+[vsixgallery]: <https://www.vsixgallery.com/extension/CopyBranchName.e8f9ce20-c64f-4068-8cf4-9be9db3a31f5>
 [repo]: <https://github.com/aberus/CopyBranchName>
 [suggestion]: <https://developercommunity.visualstudio.com/t/Copy-git-branch-name-to-clipboard/1555830>
 
@@ -8,7 +8,7 @@
 > **Help make this a built-in Visual Studio feature.** Visual Studio still can't copy a Git branch name on its own, which is the only reason this extension exists. Please **[vote for "Copy git branch name to clipboard"][suggestion]** on Developer Community so Microsoft builds it in.
 
 [![Build](https://github.com/aberus/CopyBranchName/actions/workflows/build.yaml/badge.svg)](https://github.com/aberus/CopyBranchName/actions/workflows/build.yaml)
-[![Install from VSIX Gallery](https://www.vsixgallery.com/badge/CopyBranchName.e3e0fab3-e833-45fe-9226-7cad2427e5a5.png)][vsixgallery]
+[![Install from VSIX Gallery](https://www.vsixgallery.com/badge/CopyBranchName.e8f9ce20-c64f-4068-8cf4-9be9db3a31f5.png)][vsixgallery]
 
 Download this extension from the [Visual Studio Marketplace][marketplace]
 or get the latest CI build from [Open VSIX Gallery][vsixgallery].

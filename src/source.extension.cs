@@ -8,7 +8,7 @@ namespace CopyBranchName
 {
     internal sealed partial class Vsix
     {
-        public const string Id = "CopyBranchName.e3e0fab3-e833-45fe-9226-7cad2427e5a5";
+        public const string Id = "CopyBranchName.e8f9ce20-c64f-4068-8cf4-9be9db3a31f5";
         public const string Name = "Copy Branch Name";
         public const string Description = @"Copy the current Git branch name to the clipboard from the Git menu, the right-click Git submenu, document tabs or Ctrl+Shift+Alt+B. Right-click any branch in the Git Repository window or branch picker to copy that one.";
         public const string Language = "en-US";
