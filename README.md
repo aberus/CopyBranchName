@@ -1,4 +1,4 @@
-[marketplace]: <https://marketplace.visualstudio.com/items?itemName=aberus.CopyBranchName>
+[marketplace]: <https://marketplace.visualstudio.com/items?itemName=AleksanderBerus.CopyBranchName>
 [vsixgallery]: <https://www.vsixgallery.com/extension/CopyBranchName.e8f9ce20-c64f-4068-8cf4-9be9db3a31f5>
 [repo]: <https://github.com/aberus/CopyBranchName>
 [suggestion]: <https://developercommunity.visualstudio.com/t/Copy-git-branch-name-to-clipboard/1555830>
