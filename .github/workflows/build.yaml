@@ -95,6 +95,10 @@ jobs:
     if: ${{ github.event_name == 'push' || github.event_name == 'workflow_dispatch' }}
     needs: build
     runs-on: windows-latest
+    permissions:
+      actions: read
+      contents: write   # tag and GitHub release
+      id-token: write   # Marketplace trusted publishing (GitHub OIDC)
 
     steps:
       - uses: actions/checkout@v6
@@ -117,7 +121,8 @@ jobs:
         with:
           extension-file: '${{ github.event.repository.name }}.vsix'
           publish-manifest-file: 'vs-publish.json'
-          personal-access-code: ${{ secrets.VS_PUBLISHER_ACCESS_TOKEN }}
+          # Trusted publishing policy on the AleksanderBerus publisher: aberus/CopyBranchName, build.yaml.
+          oidc: true
 
       - name: Tag and release
         if: ${{ github.event_name == 'workflow_dispatch' || contains(github.event.head_commit.message, '[release]') }}
